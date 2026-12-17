@@ -1,5 +1,8 @@
 name: CEOIDI ITB AI Content Automation
 
+permissions: 
+  contents: write
+
 on:
   workflow_dispatch:
     inputs:
