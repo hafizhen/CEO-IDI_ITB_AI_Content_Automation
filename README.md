@@ -1,12 +1,21 @@
 # CEO-IDI-ITB AI Automation
-Repositori otomasi alur kerja social media content creation berbasis AI untuk mendukung keperlukan komunikasi publik di sosial media **CEO-IDI ITB** khususnya untuk hasil riset terbarukan di ilmu kebumian ITB supaya bisa lebih tersampaikan dengan bahasa yang ringan dan menarik untuk khalayak umum.
+Repositori ini disusun untuk mengotomatisasi alur pembuatan konten media sosial berbasis AI guna mendukung komunikasi publik **CEO-IDI ITB**. Fokus utamanya adalah menerjemahkan hasil riset terbaru di bidang ilmu teknologi dan kebumian ITB ke dalam cerita atau format konten (gambar atau video dan skrip teks) yang ringan, jelas, dan menarik untuk masyarakat luas.
 
 ## Ringkasan Proyek
-- Tujuan: Mengotomatisasi tugas berulang dan menyusun alur kerja berbasis AI untuk social media content creation yang terdokumentasi rapi.
-- Status: Tahap awal pengembangan.
+- **Tujuan:** Mengurangi pekerjaan berulang dalam menyusun draf konten, merapikan alur kerja AI, dan mendokumentasikan proses otomasi secara terstruktur agar mudah dirawat sekaligus menjadi portofolio proyek.
+- **Pendekatan:** Memisahkan bahan riset mentah, instruksi/prompt AI, skrip atau workflow otomasi, serta hasil draf konten agar setiap tahap mudah ditinjau sebelum dipublikasikan.
+- **Status:** Tahap awal pengembangan (penyiapan struktur folder, prompt dasar, dan alur kerja).
 
 ## Struktur Folder
-- `README.md` — Dokumentasi utama proyek.
+- `README.md` — Dokumentasi utama tujuan, alur, dan struktur repositori.
+- `.gitignore` — Daftar file dan folder yang dikecualikan dari Git (seperti `.env` dan cache).
+- `.env.example` — Contoh variabel lingkungan dan konfigurasi API tanpa menyertakan kredensial asli.
+- `data/raw/` — Bahan riset mentah, abstrak, atau catatan awal dari topik ilmu kebumian.
+- `data/processed/` — Ringkasan riset terstruktur yang siap diolah oleh AI.
+- `prompts/` — Kumpulan prompt AI (`system_persona.md`, `ig_carousel.md`, `x_thread.md`, dan lainnya) untuk menjaga gaya bahasa tetap ringan dan akurat.
+- `workflows/` — Definisi alur otomasi (misalnya workflow n8n atau konfigurasi alur proses).
+- `scripts/` — Skrip pendukung untuk memproses data, memanggil API, atau merapikan keluaran.
+- `outputs/drafts/` — Hasil draf konten media sosial sebelum diperiksa dan ditayangkan.
 
 ## Catatan Penggunaan
-Detail skrip, konfigurasi, dan langkah menjalankan otomasi akan ditambahkan seiring berjalannya proyek.
+Rincian konfigurasi lingkungan, cara menjalankan skrip atau workflow, serta contoh hasil draf akan ditambahkan bertahap seiring berjalannya pengembangan.
