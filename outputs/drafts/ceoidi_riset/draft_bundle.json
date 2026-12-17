@@ -1,59 +1,71 @@
 {
-  "research_title_id": "Mengenal Riset Kebumian dan Mitigasi Bencana CEO-IDI ITB",
-  "core_takeaway": "Riset ini berfokus pada pengembangan teknologi observasi bumi dan analisis geospasial untuk memperkuat sistem mitigasi bencana serta pengelolaan sumber daya alam yang adaptif dan berbasis sains.",
-  "analogy_for_public": "Ibarat memasang kamera pemantau beresolusi tinggi dan sensor cerdas di seluruh rumah, teknologi observasi kebumian membantu mendeteksi tanda bahaya alam lebih awal sebelum dampak besar terjadi.",
-  "caption_and_x_thread": "[Draf X Thread & Caption] Bumi kita terus bergerak dan berubah. Lewat riset observasi kebumian di CEO-IDI ITB, kita memetakan potensi risiko dan membangun strategi mitigasi yang presisi. Sains hadir bukan hanya di laboratorium, tetapi sebagai pelindung kehidupan sehari-hari kita. Simak bagaimana data satelit dan teknologi geospasial menjaga masa depan kita tetap tangguh. #SainsITB #MitigasiBencana #GeodesiGeomatikaITB #CEOIDI",
+  "research_title_id": "Menghubungkan Riset dan Inovasi Industri Bersama CEO-IDI ITB",
+  "core_takeaway": "Riset ini berfokus pada hilirisasi inovasi dan penguatan kolaborasi antara akademisi, industri, dan pemangku kepentingan guna mendorong kemajuan teknologi nasional.",
+  "analogy_for_public": "Ibarat jembatan kokoh yang menghubungkan laboratorium penemu dengan pabrik produksi, riset ini memastikan ide cemerlang bisa berubah menjadi produk nyata yang dipakai masyarakat sehari-hari.",
+  "caption_and_x_thread": "Tahukah kamu bagaimana sebuah ide riset di kampus bisa berubah menjadi solusi nyata di masyarakat? Mari kita bedah bersama CEO-IDI ITB! Thread 1/6: Seringkali riset hebat hanya berhenti di atas kertas. Padahal, potensi di baliknya sangat besar untuk menyelesaikan masalah sehari-hari. Thread 2/6: Di sinilah peran penting kolaborasi lintas sektor. CEO-IDI ITB hadir untuk menjembatani dunia akademik dengan kebutuhan industri nyata. Thread 3/6: Melalui pendekatan yang terstruktur, riset diterjemahkan menjadi peta jalan inovasi yang aplikatif dan berdampak luas. Thread 4/6: Manfaatnya bukan cuma untuk efisiensi industri, tapi juga peningkatan kualitas hidup masyarakat secara berkelanjutan. Thread 5/6: Penasaran dengan detail implementasinya? Yuk baca rangkuman lengkapnya dan bagikan pendapatmu di kolom komentar! Thread 6/6 [QA/QC: Pastikan menambahkan DOI dan tautan resmi riset begitu data spesifik dari penulis telah tersedia].",
   "ig_carousel_slides": [
     {
       "slide_number": 1,
-      "headline": "Membaca Tanda Alam Lewat Mata Satelit",
-      "body_text": "Bagaimana para peneliti ITB memanfaatkan teknologi observasi bumi untuk memantau keselamatan lingkungan kita?",
-      "visual_prompt": "Ilustrasi modern bumi dengan orbit satelit yang memancarkan sinyal data digital ke stasiun penerima di Indonesia, palet warna biru tua ITB dan cyan."
+      "headline": "Dari Ide Kampus Jadi Solusi Nyata",
+      "body_text": "Bagaimana riset inovatif diterjemahkan menjadi dampak nyata bagi industri dan masyarakat? Temukan jawabannya di sini.",
+      "visual_prompt": "Ilustrasi minimalis modern memperlihatkan bola lampu menyala di atas gedung kampus yang terhubung dengan pabrik modern menggunakan garis cahaya hijau."
     },
     {
       "slide_number": 2,
-      "headline": "Mengapa Observasi Kebumian Penting?",
-      "body_text": "Indonesia berada di kawasan rawan bencana. Memahami dinamika lempeng, pergeseran tanah, dan cuaca ekstrem secara akurat adalah kunci pencegahan bencana.",
-      "visual_prompt": "Infografis peta Indonesia dengan layer data topografi, garis sesar geologi, dan sensor pemantau."
+      "headline": "Tantangan: Kesenjangan Riset",
+      "body_text": "Banyak inovasi brilian tertahan di laboratorium karena minimnya jembatan penghubung dengan dunia industri.",
+      "visual_prompt": "Grafis vektor dua sisi, sisi kiri menunjukkan tumpukan dokumen riset di meja, sisi kanan menunjukkan mesin pabrik, dipisahkan oleh tanda tanya besar."
     },
     {
       "slide_number": 3,
-      "headline": "Sains yang Berdampak Nyata",
-      "body_text": "Data geospasial dan penginderaan jauh diramu menjadi informasi siap pakai bagi pemerintah, perencana kota, serta masyarakat.",
-      "visual_prompt": "Ilustrasi ilmuwan di laboratorium kontrol menganalisis dasbor peta digital bencana banjir dan longsor."
+      "headline": "Peran Strategis Kolaborasi",
+      "body_text": "CEO-IDI ITB menginisiasi sinergi erat antara akademisi, inovator, dan pelaku industri untuk mempercepat hilirisasi.",
+      "visual_prompt": "Ikon tiga orang profesional dari latar belakang berbeda saling berjabat tangan membentuk lingkaran kerja sama."
     },
     {
       "slide_number": 4,
-      "headline": "Membangun Masa Depan Tangguh",
-      "body_text": "Kolaborasi riset multidisiplin CEO-IDI ITB memastikan inovasi teknologi selalu berorientasi pada keselamatan publik dan keberlanjutan.",
-      "visual_prompt": "Masyarakat urban yang aman dengan latar belakang infrastruktur cerdas tangguh bencana serta logo CEO-IDI ITB."
+      "headline": "Pendekatan Berkelanjutan",
+      "body_text": "Setiap temuan riset dievaluasi kelayakannya secara teknis dan ekonomis sebelum diterapkan secara luas.",
+      "visual_prompt": "Diagram alur sederhana berikon ikon roda gigi, grafik naik, dan daun hijau sebagai simbol keberlanjutan."
+    },
+    {
+      "slide_number": 5,
+      "headline": "Dampak Nyata untuk Publik",
+      "body_text": "Penerapan teknologi tepat guna menciptakan efisiensi, membuka lapangan kerja baru, dan menyelesaikan masalah sosial.",
+      "visual_prompt": "Ilustrasi sekelompok masyarakat tersenyum menggunakan gawai modern dengan latar belakang kota pintar yang ramah lingkungan."
+    },
+    {
+      "slide_number": 6,
+      "headline": "Mari Berdiskusi Bersama Kami",
+      "body_text": "Bagaimana menurutmu cara terbaik memajukan inovasi dalam negeri? Tulis pendapatmu di kolom komentar dan bagikan postingan ini!",
+      "visual_prompt": "Layar ponsel menampilkan ikon suka, komentar, dan bagikan dengan latar belakang gradasi warna biru tua dan emas."
     }
   ],
   "video_script_scenes": [
     {
       "scene_number": 1,
       "duration_sec": 5,
-      "narration": "Pernahkah kamu berpikir bagaimana teknologi membantu kita membaca pesan rahasia dari alam?",
-      "visual_cue": "Video dinamis pemandangan bumi dari luar angkasa bertransisi ke citra lanskap perbukitan Indonesia."
+      "narration": "Pernahkah kamu bertanya-tanya, bagaimana sebuah riset di laboratorium bisa berubah menjadi produk yang kita pakai sehari-hari?",
+      "visual_cue": "Host tampil di depan kamera dengan latar belakang animasi infografis riset yang bertransisi menjadi produk nyata."
     },
     {
       "scene_number": 2,
-      "duration_sec": 10,
-      "narration": "Di CEO-IDI ITB, para peneliti mengembangkan teknologi observasi kebumian untuk mendeteksi perubahan bentang alam secara real-time.",
-      "visual_cue": "Peneliti mengoperasikan komputer dengan tampilan pemetaan radar satelit dan data geospasial."
+      "duration_sec": 7,
+      "narration": "Sayangnya, tidak semua riset mudah sampai ke tangan masyarakat. Sering ada jarak antara dunia kampus dan kebutuhan industri.",
+      "visual_cue": "Tampilan layar terbelah (split screen) memperlihatkan suasana perpustakaan kampus dan kesibukan pabrik industri."
     },
     {
       "scene_number": 3,
-      "duration_sec": 10,
-      "narration": "Dari pemantauan pergeseran sesar hingga potensi banjir, data sains ini diolah untuk menjadi peringatan dini bagi keselamatan masyarakat.",
-      "visual_cue": "Animasi grafis visualisasi gelombang seismik dan pemetaan elevasi digital (DEM)."
+      "duration_sec": 8,
+      "narration": "Di sinilah CEO-IDI ITB mengambil peran penting sebagai jembatan penghubung untuk memastikan inovasi tidak berhenti di atas kertas.",
+      "visual_cue": "Grafis animasi jembatan menghubungkan ikon universitas dan ikon gedung perkantoran industri dengan teks CEO-IDI ITB."
     },
     {
       "scene_number": 4,
       "duration_sec": 5,
-      "narration": "Sains kebumian bukan hanya teori, tapi benteng perlindungan untuk masa depan kita. Mari dukung riset Indonesia tangguh!",
-      "visual_cue": "Grafis penutup dengan identitas visual CEO-IDI ITB dan tautan informasi riset resmi."
+      "narration": "Yuk, terus dukung karya dan inovasi lokal untuk masa depan Indonesia yang lebih mandiri!",
+      "visual_cue": "Host tersenyum ramah sambil menunjukkan logo platform IDEO dan tautan informasi di bagian bawah layar."
     }
   ],
-  "model_used": "gemini-3.8-flash"
+  "model_used": "gemini-3.5-flash-lite"
 }
