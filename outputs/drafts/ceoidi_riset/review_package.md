@@ -1,55 +1,63 @@
-# Draf Konten CEO-IDI ITB — Menghubungkan Riset dan Inovasi Industri Bersama CEO-IDI ITB
+# Draf Konten CEO-IDI ITB — Inovasi Riset CEO-IDI ITB: Menghubungkan Riset Unggulan Menuju Dampak Nyata
 
-- **Model:** `gemini-3.5-flash-lite`
+- **Model:** `gemini-3.8-flash`
 - **Status Review:** `pending_human_review`
 
 ## Inti Riset & Analogi Publik
-Riset ini berfokus pada hilirisasi inovasi dan penguatan kolaborasi antara akademisi, industri, dan pemangku kepentingan guna mendorong kemajuan teknologi nasional.
+[Catatan QA/QC: Teks sumber/abstrak belum dilampirkan; kerangka ini dirancang sebagai acuan tematik]. Riset CEO-IDI ITB berorientasi pada integrasi kepakaran multidisiplin untuk menghasilkan rekomendasi kebijakan serta solusi terapan bagi industri dan masyarakat.
 
 **Analogi Sehari-hari:**
-Ibarat jembatan kokoh yang menghubungkan laboratorium penemu dengan pabrik produksi, riset ini memastikan ide cemerlang bisa berubah menjadi produk nyata yang dipakai masyarakat sehari-hari.
+Ibarat jembatan kokoh yang menghubungkan laboratorium penemu dengan jalan raya tempat kendaraan melintas, riset ini menerjemahkan formula ilmiah rumit menjadi solusi siap pakai bagi sektor industri dan publik.
 
 ## Cabang Teks (Caption & Thread)
-Tahukah kamu bagaimana sebuah ide riset di kampus bisa berubah menjadi solusi nyata di masyarakat? Mari kita bedah bersama CEO-IDI ITB! Thread 1/6: Seringkali riset hebat hanya berhenti di atas kertas. Padahal, potensi di baliknya sangat besar untuk menyelesaikan masalah sehari-hari. Thread 2/6: Di sinilah peran penting kolaborasi lintas sektor. CEO-IDI ITB hadir untuk menjembatani dunia akademik dengan kebutuhan industri nyata. Thread 3/6: Melalui pendekatan yang terstruktur, riset diterjemahkan menjadi peta jalan inovasi yang aplikatif dan berdampak luas. Thread 4/6: Manfaatnya bukan cuma untuk efisiensi industri, tapi juga peningkatan kualitas hidup masyarakat secara berkelanjutan. Thread 5/6: Penasaran dengan detail implementasinya? Yuk baca rangkuman lengkapnya dan bagikan pendapatmu di kolom komentar! Thread 6/6 [QA/QC: Pastikan menambahkan DOI dan tautan resmi riset begitu data spesifik dari penulis telah tersedia].
+CAPTION INSTAGRAM: Dari laboratorium menuju dampak nyata! Riset di lingkungan CEO-IDI ITB terus mendorong kolaborasi strategis antara akademisi, industri, dan penentu kebijakan. Simak rangkuman agenda dan arah dampak riset kami melalui carousel berikut. Bagikan pandangan Anda di kolom komentar! [Catatan QA/QC: Masukkan data spesifik angka dampak dan metodologi begitu manuskrip lengkap tersedia]. THREAD X: 1/ Bagaimana riset akademik dapat menjawab tantangan industri dan kebijakan secara konkret? CEO-IDI ITB melalui platform IDEO memetakan urgensi hilirisasi riset berbasis sains. 2/ Kerap kali terdapat jurang antara publikasi ilmiah di kampus dengan kebutuhan implementasi di lapangan. Riset ini dirancang untuk menjembatani kesenjangan tersebut. 3/ Melalui pendekatan kolaboratif, kerangka kerja riset memetakan problem riil industri sebelum merumuskan eksperimen dan solusi terapan. 4/ Hasil temuan diharapkan memberi pedoman operasional dan arah kebijakan yang terukur. [Catatan QA/QC: Verifikasi temuan spesifik setelah naskah final diunggah]. 5/ Kolaborasi ini penting untuk memastikan setiap investasi riset berbuah efisiensi, inovasi produk, atau ketahanan sosial-ekonomi. 6/ Baca selengkapnya publikasi dan perkembangan studi ini di portal IDEO CEO-IDI ITB. Mari diskusikan peran riset strategis bagi masa depan industri Indonesia!
 
 ## Cabang Gambar (IG Carousel)
-### Slide 1: Dari Ide Kampus Jadi Solusi Nyata
-Bagaimana riset inovatif diterjemahkan menjadi dampak nyata bagi industri dan masyarakat? Temukan jawabannya di sini.
-- *Visual Prompt:* Ilustrasi minimalis modern memperlihatkan bola lampu menyala di atas gedung kampus yang terhubung dengan pabrik modern menggunakan garis cahaya hijau.
+### Slide 1: Menjembatani Sains dan Industri
+Bagaimana riset CEO-IDI ITB meretas batasan akademik menuju solusi nyata bagi pembangunan.
+- *Visual Prompt:* Clean modern graphic with an abstract bridge connecting a glowing research beaker to an industrial smart factory, ITB-inspired blue palette.
 
-### Slide 2: Tantangan: Kesenjangan Riset
-Banyak inovasi brilian tertahan di laboratorium karena minimnya jembatan penghubung dengan dunia industri.
-- *Visual Prompt:* Grafis vektor dua sisi, sisi kiri menunjukkan tumpukan dokumen riset di meja, sisi kanan menunjukkan mesin pabrik, dipisahkan oleh tanda tanya besar.
+### Slide 2: Tantangan Kesenjangan Solusi
+Banyak inovasi brilian berhenti di publikasi. Diperlukan jalur sistematis agar sains dapat diadopsi langsung oleh pasar dan regulator.
+- *Visual Prompt:* Minimalist split illustration showing a scientific paper on one side and a bustling industry landscape on the other, separated by a dotted gap line.
 
-### Slide 3: Peran Strategis Kolaborasi
-CEO-IDI ITB menginisiasi sinergi erat antara akademisi, inovator, dan pelaku industri untuk mempercepat hilirisasi.
-- *Visual Prompt:* Ikon tiga orang profesional dari latar belakang berbeda saling berjabat tangan membentuk lingkaran kerja sama.
+### Slide 3: Pendekatan Terpadu IDEO
+Mengintegrasikan analisis berbasis bukti dengan kebutuhan nyata sektor industri demi efisiensi proses riset terapan.
+- *Visual Prompt:* Isometric diagram showing data flow between university research centers, government policy hubs, and industry partners.
 
-### Slide 4: Pendekatan Berkelanjutan
-Setiap temuan riset dievaluasi kelayakannya secara teknis dan ekonomis sebelum diterapkan secara luas.
-- *Visual Prompt:* Diagram alur sederhana berikon ikon roda gigi, grafik naik, dan daun hijau sebagai simbol keberlanjutan.
+### Slide 4: Fokus Temuan Utama
+[Catatan QA/QC: Menunggu data detail]. Eksplorasi solusi adaptif yang mengoptimalkan sumber daya lokal dan teknologi mutakhir.
+- *Visual Prompt:* Clean infographic icon set featuring gears, green technology leaves, and data charts symbolizing innovation synergy.
 
-### Slide 5: Dampak Nyata untuk Publik
-Penerapan teknologi tepat guna menciptakan efisiensi, membuka lapangan kerja baru, dan menyelesaikan masalah sosial.
-- *Visual Prompt:* Ilustrasi sekelompok masyarakat tersenyum menggunakan gawai modern dengan latar belakang kota pintar yang ramah lingkungan.
+### Slide 5: Implikasi bagi Kebijakan
+Memberikan peta jalan yang solid bagi pembuat kebijakan dalam merumuskan regulasi berbasis sains terkini.
+- *Visual Prompt:* Stylized illustration of a roadmap with milestones leading towards sustainable national innovation.
 
-### Slide 6: Mari Berdiskusi Bersama Kami
-Bagaimana menurutmu cara terbaik memajukan inovasi dalam negeri? Tulis pendapatmu di kolom komentar dan bagikan postingan ini!
-- *Visual Prompt:* Layar ponsel menampilkan ikon suka, komentar, dan bagikan dengan latar belakang gradasi warna biru tua dan emas.
+### Slide 6: Dampak terhadap Industri
+Mendorong adopsi teknologi tepat guna untuk mendongkrak daya saing industri nasional secara berkelanjutan.
+- *Visual Prompt:* Modern industrial facility with solar arrays, automated systems, and clean eco-friendly tech visual elements.
+
+### Slide 7: Mari Berkolaborasi
+Ingin mengeksplorasi potensi riset ini untuk organisasi Anda? Kunjungi platform IDEO CEO-IDI ITB dan mari berdiskusi di komentar.
+- *Visual Prompt:* Call to action slide with ITB and IDEO branding cues, clean typography, and a modern digital portal mockup on a tablet.
 
 ## Cabang Video (Skrip & Scene)
 ### Scene 1 (5s)
-- **Narasi:** Pernahkah kamu bertanya-tanya, bagaimana sebuah riset di laboratorium bisa berubah menjadi produk yang kita pakai sehari-hari?
-- **Visual Cue:** Host tampil di depan kamera dengan latar belakang animasi infografis riset yang bertransisi menjadi produk nyata.
+- **Narasi:** Pernahkah Anda bertanya, ke mana perginya hasil riset ilmiah setelah dipublikasikan?
+- **Visual Cue:** Presenter santai di laboratorium atau ruang riset modern ITB memegang laporan penelitian.
 
-### Scene 2 (7s)
-- **Narasi:** Sayangnya, tidak semua riset mudah sampai ke tangan masyarakat. Sering ada jarak antara dunia kampus dan kebutuhan industri.
-- **Visual Cue:** Tampilan layar terbelah (split screen) memperlihatkan suasana perpustakaan kampus dan kesibukan pabrik industri.
+### Scene 2 (10s)
+- **Narasi:** CEO-IDI ITB menginisiasi riset strategis untuk memastikan inovasi kampus dapat langsung menjawab problem industri dan kebijakan publik.
+- **Visual Cue:** B-roll interaksi tim peneliti di depan monitor data analitik dan prototipe teknologi.
 
-### Scene 3 (8s)
-- **Narasi:** Di sinilah CEO-IDI ITB mengambil peran penting sebagai jembatan penghubung untuk memastikan inovasi tidak berhenti di atas kertas.
-- **Visual Cue:** Grafis animasi jembatan menghubungkan ikon universitas dan ikon gedung perkantoran industri dengan teks CEO-IDI ITB.
+### Scene 3 (15s)
+- **Narasi:** Melalui kerangka kerja terpadu, riset ini memetakan solusi presisi bagi tantangan nyata di lapangan. Detail temuan empiris akan segera diverifikasi lebih lanjut.
+- **Visual Cue:** Animasi grafis motion design menampilkan diagram alur riset-ke-industri disertai label tinjauan ilmiah.
 
-### Scene 4 (5s)
-- **Narasi:** Yuk, terus dukung karya dan inovasi lokal untuk masa depan Indonesia yang lebih mandiri!
-- **Visual Cue:** Host tersenyum ramah sambil menunjukkan logo platform IDEO dan tautan informasi di bagian bawah layar.
+### Scene 4 (10s)
+- **Narasi:** Hasilnya? Kebijakan yang lebih akurat dan industri yang lebih kompetitif berbasis sains.
+- **Visual Cue:** Footage cuplikan industri modern yang beroperasi efisien dan pertemuan meja bundar pemangku kebijakan.
+
+### Scene 5 (5s)
+- **Narasi:** Ikuti terus kabar perkembangan riset ini di platform IDEO CEO-IDI ITB!
+- **Visual Cue:** Teks ajakan bertindak (CTA) dan logo CEO-IDI ITB beserta URL platform IDEO di layar.
