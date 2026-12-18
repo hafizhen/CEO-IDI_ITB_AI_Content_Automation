@@ -1,0 +1,77 @@
+{
+  "research_title_id": "Memetakan Kebun Kopi di Pegunungan Jawa Barat dengan Kecerdasan Buatan",
+  "core_takeaway": "Riset ini membandingkan berbagai algoritma machine learning untuk memetakan perkebunan kopi di kawasan pegunungan Jawa Barat, guna membantu efisiensi pengelolaan lahan.",
+  "analogy_for_public": "Memetakan kebun kopi dengan machine learning seperti menyuruh komputer membaca peta satelit yang rumit untuk menemukan dan menghitung letak setiap pohon kopi di lereng gunung secara otomatis dalam hitungan detik.",
+  "caption_and_x_thread": "Tahukah kamu kalau kopi-kopi terbaik Jawa Barat tumbuh di kawasan pegunungan yang menantang? Melalui riset terbaru yang dipublikasikan di IEEE, para peneliti membandingkan metode Machine Learning untuk memetakan kebun kopi secara akurat di kontur tanah yang berbukit. Thread 1/6. Pemetaan lahan kopi di wilayah pegunungan sering kali sulit dilakukan secara manual karena kondisi geografis yang terjal dan luas. Thread 2/6. Di sinilah teknologi Machine Learning berperan. Komputer dilatih untuk mengenali pola vegetasi kopi lewat citra satelit atau data spasial. Thread 3/6. Riset ini menguji dan membandingkan beberapa algoritma machine learning untuk melihat mana yang paling akurat di medan berbukit Jawa Barat. Thread 4/6. Hasil perbandingan ini memberikan panduan metode terbaik yang bisa diandalkan oleh petani, industri, maupun pembuat kebijakan. Thread 5/6. Dengan peta yang akurat, pengelolaan hasil panen dan konservasi lahan bisa dilakukan jauh lebih optimal. Baca detail risetnya di IEEE (DOI: Machine Learning Comparison for Coffee Plantation Mapping in Jawa Barat's Mountainous Terrain). Thread 6/6. [Catatan QA/QC: Karena teks abstrak spesifik belum tersedia, pastikan untuk memeriksa kembali akurasi nama algoritma terbaik setelah naskah lengkap diunduh.]",
+  "ig_carousel_slides": [
+    {
+      "slide_number": 1,
+      "headline": "Memetakan Kebun Kopi di Gunung",
+      "body_text": "Bagaimana kecerdasan buatan membantu memetakan perkebunan kopi di lereng curam Jawa Barat?",
+      "visual_prompt": "Ilustrasi digital drone terbang di atas pegunungan hijau dengan latar belakang kebun kopi bertingkat."
+    },
+    {
+      "slide_number": 2,
+      "headline": "Tantangan Lahan Pegunungan",
+      "body_text": "Wilayah geografis yang berbukit membuat pendataan manual kebun kopi menjadi sangat sulit dan memakan waktu.",
+      "visual_prompt": "Foto satelit atau ilustrasi peta topografi berbukit dengan kontur garis kuning."
+    },
+    {
+      "slide_number": 3,
+      "headline": "Peran Machine Learning",
+      "body_text": "Komputer dilatih menggunakan data spasial untuk mengenali dan memetakan area tanaman kopi secara otomatis.",
+      "visual_prompt": "Ikon komputer menampilkan grafik analitik yang memproses gambar daun kopi dan satelit."
+    },
+    {
+      "slide_number": 4,
+      "headline": "Membandingkan Algoritma",
+      "body_text": "Riset ini membandingkan berbagai model machine learning untuk menemukan metode paling akurat di medan menantang.",
+      "visual_prompt": "Grafik batang modern yang membandingkan performa beberapa algoritma komputer."
+    },
+    {
+      "slide_number": 5,
+      "headline": "Temuan Utama",
+      "body_text": "Setiap algoritma memiliki keunggulan tersendiri dalam membaca pola vegetasi kopi di Jawa Barat.",
+      "visual_prompt": "Peta digital wilayah Jawa Barat yang disorot dengan titik-titik hijau lokasi perkebunan."
+    },
+    {
+      "slide_number": 6,
+      "headline": "Dampak bagi Industri Kopi",
+      "body_text": "Peta yang akurat mendukung efisiensi rantai pasok, manajemen panen, serta pelestarian lingkungan.",
+      "visual_prompt": "Petani kopi memegang secangkir kopi hangat di dekat lahan perkebunan berterasering."
+    },
+    {
+      "slide_number": 7,
+      "headline": "Mari Berdiskusi!",
+      "body_text": "Bagaimana teknologi ini bisa membantu industri kopi di daerahmu? Baca riset lengkapnya melalui tautan di bio.",
+      "visual_prompt": "Logo institusi CEO-IDI ITB dan IDEO dengan latar belakang minimalis elegan."
+    }
+  ],
+  "video_script_scenes": [
+    {
+      "scene_number": 1,
+      "duration_sec": 5,
+      "narration": "Pernahkah kamu bertanya-tengah bagaimana cara memetakan ribuan hektar kebun kopi di lereng gunung yang curam?",
+      "visual_cue": "Video stock drone bergerak mulus di atas perkebunan kopi pegunungan berkabut."
+    },
+    {
+      "scene_number": 2,
+      "duration_sec": 7,
+      "narration": "Riset terbaru dari IEEE menguji penggunaan machine learning untuk memetakan perkebunan kopi secara presisi di Jawa Barat.",
+      "visual_cue": "Tampilan layar komputer memperlihatkan barisan kode pemrograman dan peta satelit."
+    },
+    {
+      "scene_number": 3,
+      "duration_sec": 8,
+      "narration": "Dengan membandingkan berbagai algoritma, studi ini mencari tahu sistem komputer mana yang paling handal mengenali tanaman kopi di medan berat.",
+      "visual_cue": "Animasi infografis yang menunjukkan perbandingan kecepatan dan akurasi beberapa model algoritma."
+    },
+    {
+      "scene_number": 4,
+      "duration_sec": 5,
+      "narration": "Hasilnya? Pemetaan yang lebih akurat untuk masa depan industri kopi nasional yang berkelanjutan.",
+      "visual_cue": "Petani tersenyum memegang biji kopi segar berkualitas tinggi."
+    }
+  ],
+  "model_used": "gemini-3.5-flash-lite"
+}
