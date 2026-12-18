@@ -1,0 +1,77 @@
+{
+  "research_title_id": "Memetakan Risiko Kriminalitas di Kawasan Permukiman: Studi Kasus Kelurahan Sukagalih, Kota Bandung",
+  "core_takeaway": "Riset ini mengkaji kerentanan dan faktor risiko kriminalitas pada lingkungan permukiman di Kelurahan Sukagalih, Kota Bandung, guna memberikan dasar berbasis spasial dan data lingkungan bagi perumusan strategi pencegahan kejahatan serta penataan ruang permukiman yang lebih aman. [Catatan QA/QC: Rincian persentase angka, metode analitis spesifik, dan temuan empiris detail perlu dilengkapi saat naskah lengkap telah diverifikasi].",
+  "analogy_for_public": "Memetakan risiko kriminalitas di pemukiman ibarat mendeteksi titik bocor pada pipa air rumah: kita mengidentifikasi celah lingkungan seperti gang gelap, minimnya pengawasan visual, atau aksesibilitas ruang yang memudahkan terjadinya kebocoran (kejahatan), sehingga warga dan pengelola dapat memperkuat sistem pengamanan tepat sasaran.",
+  "caption_and_x_thread": "Draf Caption Instagram:\nSeberapa aman lingkungan tempat tinggal kita dari risiko kejahatan? Melalui studi kasus di Kelurahan Sukagalih, Kota Bandung, peneliti mengkaji dinamika risiko kriminalitas di kawasan permukiman untuk mewujudkan lingkungan yang lebih berketahanan dan aman bagi warga. Pendekatan berbasis data spasial dan lingkungan menjadi kunci dalam mitigasi kejahatan perkotaan. Simak selengkapnya pada carousel berikut!\n\n[Catatan QA/QC: Konfirmasi temuan spesifik dan indikator spasial utama dengan naskah lengkap di ACM DL].\n\n---\n\nDraf X Thread:\n1/ Bagaimana karakteristik permukiman kota mempengaruhi potensi kejahatan? Riset terbitan ACM ini meneliti risiko kriminalitas di kawasan permukiman Kelurahan Sukagalih, Kota Bandung. Sebuah perspektif penting untuk penataan kota ramah warga. Simak utas berikut! #RisetIDEO #ITB #UrbanSafety\n\n2/ Permukiman padat sering kali menghadapi tantangan keamanan akibat tata letak ruang, pencahayaan, serta tingkat keterbukaan akses. Memahami risiko kriminalitas bukan sekadar mencatat kejadian, melainkan mengenali faktor spasial dan sosial yang membentuknya.\n\n3/ Melalui fokus di Sukagalih, studi ini menyoroti bagaimana kondisi lingkungan fisik permukiman berinteraksi dengan dinamika aktivitas lokal sehari-hari dalam mempengaruhi tingkat kerentanan kejahatan.\n\n4/ Memahami titik dan faktor risiko ini sangat krusial bagi pemerintah lokal, aparat keamanan, dan paguyuban warga untuk merancang intervensi yang presisi—mulai dari penerangan jalan, desain gang, hingga pengawasan lingkungan berbasis komunitas (CPTED).\n\n5/ Baca rincian riset selengkapnya melalui DOI: 10.1145/3718391.3718416. Mari diskusikan: perbaikan lingkungan apa yang paling mendesak untuk meningkatkan rasa aman di lingkungan tempat tinggal Anda? [Catatan QA/QC: Angka statistik kejahatan lokal akan diverifikasi ulang saat naskah utuh diakses].",
+  "ig_carousel_slides": [
+    {
+      "slide_number": 1,
+      "headline": "Seberapa Aman Permukiman Kita?",
+      "body_text": "Memetakan risiko kriminalitas di kawasan perkotaan: Studi kasus Kelurahan Sukagalih, Kota Bandung.",
+      "visual_prompt": "Clean graphic illustration of an urban residential neighborhood in Bandung at dusk with subtle heat map glowing lines representing safety assessment zones, modern editorial style with blue and orange accents."
+    },
+    {
+      "slide_number": 2,
+      "headline": "Ruang Kota & Rasa Aman",
+      "body_text": "Kejahatan tidak terjadi di ruang hampa. Desain fisik lorong, penerangan, dan kepadatan aktivitas permukiman sangat mempengaruhi tingkat kerentanan sebuah kawasan.",
+      "visual_prompt": "Vector illustration showing contrast between a well-lit accessible residential alley and a dark narrow walkway, highlighting environmental safety design concepts without dramatic violence."
+    },
+    {
+      "slide_number": 3,
+      "headline": "Studi di Sukagalih, Bandung",
+      "body_text": "Riset ini mengamati bagaimana faktor spasial dan pola lingkungan di Kelurahan Sukagalih membentuk titik-titik kerentanan kriminalitas di tengah padatnya permukiman.",
+      "visual_prompt": "Stylized 2D map overview of Sukagalih urban layout in Bandung with data overlays and geo-pins marking observational spatial nodes."
+    },
+    {
+      "slide_number": 4,
+      "headline": "Pentingnya Pemetaan Risiko",
+      "body_text": "Dengan menganalisis parameter lingkungan dan pola spasial, mitigasi kejahatan dapat dipindahkan dari sekadar respons pasif menjadi tindakan pencegahan dini yang terukur.",
+      "visual_prompt": "Infographic dashboard concept displaying analytical urban safety indicators, radar charts, and spatial risk factor icons."
+    },
+    {
+      "slide_number": 5,
+      "headline": "Manfaat Bagi Warga & Pembuat Kebijakan",
+      "body_text": "Data risiko memandu perbaikan fasilitas publik: penempatan lampu jalan, optimalisasi pos ronda, hingga desain ruang terbuka yang mendukung pengawasan alami warga.",
+      "visual_prompt": "Flat illustration of urban planners and community members looking at a neighborhood revitalization map with streetlights and community monitoring posts."
+    },
+    {
+      "slide_number": 6,
+      "headline": "Mari Berkolaborasi!",
+      "body_text": "Mewujudkan lingkungan yang aman butuh sinergi riset spasial, kebijakan pemerintah, dan keaktifan warga. Simak riset lengkap via DOI: 10.1145/3718391.3718416. [Catatan QA/QC: Data statistik detail menyusul verifikasi naskah].",
+      "visual_prompt": "Call-to-action layout featuring ITB/IDEO design language, a book/paper icon, and prompt to share perspective in comments."
+    }
+  ],
+  "video_script_scenes": [
+    {
+      "scene_number": 1,
+      "duration_sec": 5,
+      "narration": "Pernahkah kamu memperhatikan mengapa satu sudut jalan terasa aman, sementara sudut lainnya membuat was-was?",
+      "visual_cue": "Video footages of quiet residential alleys in Bandung shifting from well-lit open space to narrow dimly lit path."
+    },
+    {
+      "scene_number": 2,
+      "duration_sec": 7,
+      "narration": "Sebuah riset terbaru membedah risiko kriminalitas di kawasan permukiman Kelurahan Sukagalih, Kota Bandung.",
+      "visual_cue": "Motion graphic showing a map of Bandung zooming into Sukagalih with a digital boundary highlighting the area."
+    },
+    {
+      "scene_number": 3,
+      "duration_sec": 8,
+      "narration": "Bukan sekadar mencatat kasus, riset ini menelaah bagaimana struktur lingkungan fisik permukiman mempengaruhi potensi terjadinya kejahatan.",
+      "visual_cue": "Animated diagram displaying factors like street visibility, lighting, building density, and foot traffic."
+    },
+    {
+      "scene_number": 4,
+      "duration_sec": 6,
+      "narration": "Pemetaan spasial ini membantu kita memahami titik rawan sehingga perbaikan lingkungan bisa tepat sasaran.",
+      "visual_cue": "Screen mockup showing analytical GIS layer turning red risk points into green managed zones with public lighting icons."
+    },
+    {
+      "scene_number": 5,
+      "duration_sec": 4,
+      "narration": "Lingkungan aman berawal dari data yang presisi. Baca riset lengkapnya dan ceritakan kondisi tempat tinggalmu di kolom komentar!",
+      "visual_cue": "Closing screen with DOI reference 10.1145/3718391.3718416 and CEO-IDI ITB / IDEO branding."
+    }
+  ],
+  "model_used": "gemini-3.8-flash"
+}
