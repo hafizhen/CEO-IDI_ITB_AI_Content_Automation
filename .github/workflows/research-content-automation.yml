@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       doi:
-        description: 'DOI Publikasi Riset (Opsional, contoh: Criminality Risk of Residential Area in Sukagalih Urban Village, Bandung City)'
+        description: 'Judul Publikasi Riset (Opsional, contoh: Criminality Risk of Residential Area in Sukagalih Urban Village, Bandung City)'
         required: false
         type: string
       url:
