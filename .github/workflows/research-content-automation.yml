@@ -7,11 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       doi:
-        description: 'DOI Publikasi Riset (Opsional, contoh: 10.5194/isprs-archives-xlviii-2-w8-2024-411-2024)'
+        description: 'DOI Publikasi Riset (Opsional, contoh: Criminality Risk of Residential Area in Sukagalih Urban Village, Bandung City)'
         required: false
         type: string
       url:
-        description: 'URL Artikel/Riset (Must, contoh: https://ideo.geoai.id/)'
+        description: 'URL Artikel/Riset (Must, contoh: https://dl.acm.org/doi/10.1145/3718391.3718416)'
         required: false
         type: string
       abstract_text:
