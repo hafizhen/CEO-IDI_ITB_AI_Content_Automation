@@ -1,0 +1,77 @@
+{
+  "research_title_id": "Menghitung Penyusutan Air Tanah dan Penurunan Tanah di Cekungan Bandung Menggunakan Satelit",
+  "core_takeaway": "Pengamatan satelit GRACE-FO dan InSAR mengonfirmasi penyusutan volume air tanah di Cekungan Bandung mencapai 0,56 hingga 1,38 km3 per tahun, yang konsisten dengan angka penurunan muka tanah (amblesan) dan rekaman ekstraksi air tanah.",
+  "analogy_for_public": "Mengukur air tanah dari luar angkasa seperti menimbang berat spons raksasa basah dari jauh (satelit GRACE) sambil mengukur seberapa kempes permukaan spons tersebut menggunakan penggaris sinar laser (satelit InSAR).",
+  "caption_and_x_thread": "[Draf Caption IG & X Thread] Bandung sedang kehilangan pasokan air tanah secara signifikan. Riset terbaru memanfaatkan data satelit GRACE-FO dan InSAR untuk menghitung estimasi kehilangan air tanah di Cekungan Bandung. Hasilnya menunjukkan penyusutan air tanah berkisar 0,56 hingga 1,38 km3/tahun. Angka ini selaras dengan model ekstraksi air tanah yang mencatatkan pengambilan hingga 1,1 km3/tahun. Penurunan air tanah ini berhubungan langsung dengan laju penurunan tanah (subsidence) di Bandung. Integrasi data satelit membantu memetakan krisis air tanpa perlu mengganggu tanah, namun tetap membutuhkan validasi survei hidrogeologi darat secara berkala. Catatan QA/QC: Perlu verifikasi ulang untuk penyesuaian bias parameter akuifer tertekan dan tak tertekan pada pemodelan lokal.",
+  "ig_carousel_slides": [
+    {
+      "slide_number": 1,
+      "headline": "Seberapa Banyak Air Tanah Bandung yang Hilang?",
+      "body_text": "Riset terbaru memanfaatkan satelit canggih untuk mengukur penyusutan air tanah dan dampaknya terhadap penurunan tanah di Cekungan Bandung.",
+      "visual_prompt": "Ilustrasi peta digital Cekungan Bandung dari pandangan satelit dengan efek cahaya inframerah dan ikon grafik menurun."
+    },
+    {
+      "slide_number": 2,
+      "headline": "Ancaman Penurunan Muka Tanah",
+      "body_text": "Pengambilan air tanah berlebih membuat rongga tanah mengempis, memicu penurunan permukaan tanah (land subsidence) di berbagai titik Bandung.",
+      "visual_prompt": "Ilustrasi penampang tanah yang menyusut dan mengempis di bawah permukaan kota."
+    },
+    {
+      "slide_number": 3,
+      "headline": "Deteksi dari Luar Angkasa",
+      "body_text": "Peneliti menggabungkan satelit GRACE(FO) yang mengukur perubahan gravitasi/massa air dan InSAR yang mengukur pergeseran permukaan tanah hingga milimeter.",
+      "visual_prompt": "Dua satelit mengorbit Bumi memancarkan gelombang radar ke area cekungan daratan."
+    },
+    {
+      "slide_number": 4,
+      "headline": "Temuan: 0,56 - 1,38 km3 Air Hilang per Tahun",
+      "body_text": "Estimasi penyusutan air tanah mencapai hingga 1,38 km3 per tahun, sejalan dengan data pengambilan air tanah riil yang mencapai 1,1 km3 per tahun.",
+      "visual_prompt": "Grafik infografis 3D menunjukkan kubus air raksasa melambangkan volume 1 km3 yang berkurang."
+    },
+    {
+      "slide_number": 5,
+      "headline": "Hubungan Langsung Air Tanah & Amblesan",
+      "body_text": "Data mengonfirmasi bahwa daerah dengan penurunan air tanah paling drastis mengalami laju amblesan tanah paling cepat.",
+      "visual_prompt": "Diagram garis yang memperlihatkan penurunan muka air tanah sejajar dengan kurva penurunan permukaan tanah."
+    },
+    {
+      "slide_number": 6,
+      "headline": "Langkah Penting untuk Masa Depan",
+      "body_text": "Pemanfaatan satelit terbukti efektif untuk pemantauan krisis air, tetapi pemantauan sumur dalam dan pemodelan hidrologi lokal tetap wajib ditingkatkan.",
+      "visual_prompt": "Ikon stasiun pemantauan air tanah berpadu dengan sensor satelit dan layar data digital."
+    },
+    {
+      "slide_number": 7,
+      "headline": "Pelajari Lebih Lanjut",
+      "body_text": "Mari jaga keberlanjutan air tanah kita. Baca publikasi lengkap riset ini di platform IDEO & CEO-IDI ITB.",
+      "visual_prompt": "Tampilan bersih logo CEO-IDI ITB dan IDEO dengan tombol call-to-action Swipe Up / Link di Bio."
+    }
+  ],
+  "video_script_scenes": [
+    {
+      "scene_number": 1,
+      "duration_sec": 5,
+      "narration": "Tahukah kamu bahwa daratan Bandung terus mengalami penurunan akibat penyusutan air tanah?",
+      "visual_cue": "Video time-lapse suasana kota Bandung diikuti efek animasi retakan tanah halus."
+    },
+    {
+      "scene_number": 2,
+      "duration_sec": 10,
+      "narration": "Menggunakan satelit GRACE-FO dan InSAR, peneliti memantau perubahan massa air dan pergeseran tanah dari luar angkasa.",
+      "visual_cue": "Animasi 3D satelit memindai area Cekungan Bandung dengan garis laser radar."
+    },
+    {
+      "scene_number": 3,
+      "duration_sec": 10,
+      "narration": "Hasilnya menunjukkan Cekungan Bandung kehilangan hingga 1,38 kilometer kubik air tanah setiap tahunnya, yang mempercepat penurunan tanah.",
+      "visual_cue": "Tampilan teks grafik angka volume air memudar dan grafik penurunan tanah menajam."
+    },
+    {
+      "scene_number": 4,
+      "duration_sec": 8,
+      "narration": "Teknologi pemantauan satelit ini menjadi kunci bagi mitigasi krisis air dan penataan ruang kota yang lebih aman.",
+      "visual_cue": "Presenter memegang tablet menampilkan dashboard data satelit dengan teks penutup dan logo ITB."
+    }
+  ],
+  "model_used": "gemini-3.6-flash"
+}
