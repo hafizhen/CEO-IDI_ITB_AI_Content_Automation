@@ -2,7 +2,7 @@
 Repositori ini disusun untuk mengotomatisasi alur pembuatan konten media sosial berbasis AI guna mendukung komunikasi publik **CEO-IDI ITB**. Fokus utamanya adalah menerjemahkan hasil riset terbaru di bidang ilmu teknologi dan kebumian ITB ke dalam cerita atau format konten (gambar atau video dan skrip teks) yang ringan, jelas, dan menarik untuk masyarakat luas.
 
 ## Ringkasan Proyek
-- **Tujuan:** Mengurangi pekerjaan berulang dalam menyusun draf konten, merapikan alur kerja AI, dan mendokumentasikan proses otomasi secara terstruktur agar mudah dirawat sekaligus menjadi portofolio proyek.
+- **Tujuan:** Mengurangi pekerjaan berulang dalam menyusun draf konten dengan merapikan alur kerja AI, dan mendokumentasikan proses otomasi secara terstruktur sehingga konten riset khususnya di ilmu teknologi kebumian dapat sampai ke masyarakat yang lebih luas.
 - **Pendekatan:** Memisahkan bahan riset mentah, instruksi/prompt AI, skrip atau workflow otomasi, serta hasil draf konten agar setiap tahap mudah ditinjau sebelum dipublikasikan.
 - **Status:** Tahap awal pengembangan (penyiapan struktur folder, prompt dasar, dan alur kerja).
 
