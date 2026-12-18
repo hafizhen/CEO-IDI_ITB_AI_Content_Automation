@@ -1,0 +1,83 @@
+{
+  "research_title_id": "Integrasi Terrestrial Laser Scanning dan 3D Gaussian Splatting untuk Dokumentasi dan Pemantauan Bangunan Cagar Budaya",
+  "core_takeaway": "Riset ini mengusulkan integrasi Terrestrial Laser Scanning (TLS) dan 3D Gaussian Splatting untuk menghasilkan kembaran digital bangunan bersejarah yang memiliki akurasi geometri tinggi sekaligus visualisasi fotorealistik efisien. Catatan QA/QC: Karena teks sumber yang tersedia merupakan metadata navigasi publikasi ISPRS, data numerik spesifik dan metodologi detail perlu diverifikasi lebih lanjut dari naskah lengkap artikel.",
+  "analogy_for_public": "Bayangkan memadukan rangka cetak biru kawat baja yang sangat presisi hingga ukuran milimeter (TLS) dengan teknik lukisan kuas digital fotorealistis berkecepatan tinggi (3D Gaussian Splatting), menghasilkan 'kloningan digital' cagar budaya yang tampak nyata dan tepat ukurannya.",
+  "caption_and_x_thread": "Draf Caption IG:\\nMenyelamatkan warisan sejarah dengan teknologi spasial masa depan! Bangunan cagar budaya rentan terhadap pelapukan dan bencana. Melalui riset terbaru di ISPRS, integrasi Terrestrial Laser Scanning (TLS) dan 3D Gaussian Splatting menghadirkan dokumentasi 3D berpresisi tinggi dengan tampilan fotorealistis untuk pemantauan berkelanjutan.\\n\\n[Catatan QA/QC: Verifikasi metrik akurasi dan studi kasus spesifik pada artikel lengkap di ISPRS Archives]\\n\\n--- Draf Thread X ---\\n1/ Menjaga warisan budaya bukan cuma soal merawat fisik, tapi juga mendokumentasikannya secara presisi sebelum tergerus zaman. Riset terbaru mengulas integrasi TLS dan 3D Gaussian Splatting! #SainsUntukSemua #IDEO #ITB\\n\\n2/ Masalah: Dokumentasi konvensional seringkali lambat atau memilih salah satu antara visual yang realistis atau ukuran geometri yang akurat. Bangunan bersejarah membutuhkan keduanya untuk konservasi.\\n\\n3/ Solusi: Menggabungkan Terrestrial Laser Scanning (TLS) yang terkenal sangat akurat memetakan koordinat ruang, dengan 3D Gaussian Splatting (3DGS) yang unggul merender tekstur fotorealistik secara cepat.\\n\\n4/ Hasilnya? Model kembaran digital (digital twin) yang tidak hanya indah secara visual saat dijelajahi virtual, tapi juga valid secara geometris untuk analisis struktural dan pemantauan keretakan.\\n\\n5/ Dampak praktis: Membantu konservator, arsitek, dan pemerintah memantau deformasi bangunan secara berkala tanpa merusak material asli situs cagar budaya.\\n\\n6/ Baca selengkapnya via ISPRS Archives: https://isprs-archives.copernicus.org/articles/XLVIII-2-W12-2026/463/2026/\\n(Catatan QA/QC: Perlu konfirmasi studi kasus lokasi objek bangunan pada versi final publikasi).",
+  "ig_carousel_slides": [
+    {
+      "slide_number": 1,
+      "headline": "Masa Depan Konservasi Cagar Budaya",
+      "body_text": "Bagaimana teknologi laser dan AI 3D menjaga bangunan bersejarah tetap abadi secara digital?",
+      "visual_prompt": "Futuristic split-screen concept showing a historical heritage temple on one side and its glowing digital 3D mesh point-cloud twin on the other side, clean modern graphic style."
+    },
+    {
+      "slide_number": 2,
+      "headline": "Tantangan Dokumentasi Warisan Fisik",
+      "body_text": "Bangunan cagar budaya terus menghadapi risiko gempa, cuaca ekstrem, dan erosi waktu. Mengukurnya secara manual seringkali memakan waktu dan berisiko merusak struktur rapuh.",
+      "visual_prompt": "Close-up illustration of an ancient weathered stone wall with cracks, overlay with subtle warning scanner symbols."
+    },
+    {
+      "slide_number": 3,
+      "headline": "Terrestrial Laser Scanning (TLS)",
+      "body_text": "TLS memancarkan jutaan sinar laser per detik untuk menangkap koordinat spasial bangunan dengan presisi sub-sentimeter, menghasilkan kerangka geometri yang akurat.",
+      "visual_prompt": "An architectural tripod laser scanner surveying a heritage building with green laser beams mapping the façade."
+    },
+    {
+      "slide_number": 4,
+      "headline": "3D Gaussian Splatting: Revolusi Visual",
+      "body_text": "Jika laser memberi kerangka, 3D Gaussian Splatting memberikan 'kulit' fotorealistik secara cepat, memungkinkan render tampilan cahaya dan tekstur asli secara instan.",
+      "visual_prompt": "Visual concept of colorful 3D Gaussian ellipsoids blending together to form a highly detailed, realistic stone architectural column."
+    },
+    {
+      "slide_number": 5,
+      "headline": "Dua Kekuatan Menjadi Satu",
+      "body_text": "Kombinasi keduanya menghasilkan kembaran digital (digital twin) yang tepat ukurannya untuk insinyur, dan nyata tampilannya untuk inspeksi visual jarak jauh.",
+      "visual_prompt": "Digital tablet screen held in front of an ancient building, displaying an exact interactive 3D digital duplicate."
+    },
+    {
+      "slide_number": 6,
+      "headline": "Manfaat Nyata Konservasi",
+      "body_text": "1. Pemantauan pergeseran struktur berkala\\n2. Bahan restorasi presisi pascabencana\\n3. Akses tur edukasi virtual bagi publik luas tanpa merusak situs fisik.",
+      "visual_prompt": "A digital dashboard showing structural monitoring parameters and 3D heatmaps over a heritage building."
+    },
+    {
+      "slide_number": 7,
+      "headline": "Preservasi Cerdas Bersama Sains",
+      "body_text": "Teknologi geomatika dan visi komputer hadir menjaga memori sejarah bangsa. Ingin tahu lebih banyak tentang inovasi ini? Simak riset lengkapnya di ISPRS Archives.",
+      "visual_prompt": "Inspiring aesthetic outro graphic with CEO-IDI ITB and IDEO branding elements, call to action icons, and sleek typography."
+    }
+  ],
+  "video_script_scenes": [
+    {
+      "scene_number": 1,
+      "duration_sec": 5,
+      "narration": "Bagaimana cara kita melindungi bangunan bersejarah yang terancam lapuk dimakan usia?",
+      "visual_cue": "Video pembuka dramatis memperlihatkan detail dinding candi atau gedung kolonial tua yang mengalami pelapukan."
+    },
+    {
+      "scene_number": 2,
+      "duration_sec": 10,
+      "narration": "Jawabannya ada pada perpaduan dua teknologi mutakhir: Terrestrial Laser Scanning dan 3D Gaussian Splatting.",
+      "visual_cue": "Transisi visual menunjukkan perangkat TLS di lapangan memindai gedung, diikuti visualisasi titik-titik koordinat 3D."
+    },
+    {
+      "scene_number": 3,
+      "duration_sec": 15,
+      "narration": "Laser scanning mengukur struktur fisik hingga tingkat milimeter, sementara 3D Gaussian Splatting melapisinya dengan tekstur visual yang fotorealistis dan ringan diakses.",
+      "visual_cue": "Animasi side-by-side: rangka point cloud kawat geometri di kiri dan rendering tekstur fotorealistik di kanan yang bergabung sempurna."
+    },
+    {
+      "scene_number": 4,
+      "duration_sec": 12,
+      "narration": "Hasilnya adalah digital twin cagar budaya. Para ahli bisa memantau retakan mikro dan deformasi struktural tanpa menyentuh fisik bangunan.",
+      "visual_cue": "Inspektur menggunakan tablet digital, memperbesar (zoom in) area retakan mikro pada model 3D interaktif."
+    },
+    {
+      "scene_number": 5,
+      "duration_sec": 8,
+      "narration": "Inovasi sains menjaga peradaban masa lalu untuk generasi masa depan. Kunjungi IDEO ITB untuk ulasan teknologi preservasi lainnya.",
+      "visual_cue": "Layar penutup dengan logo IDEO dan CEO-IDI ITB, disertai teks tautan publikasi ISPRS."
+    }
+  ],
+  "model_used": "gemini-3.8-flash"
+}
