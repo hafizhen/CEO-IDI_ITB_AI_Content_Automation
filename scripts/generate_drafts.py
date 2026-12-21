@@ -1,3 +1,10 @@
+"""Susun paket draf konten (teks, IG carousel, video) dari riset terbaru memakai Gemini.
+
+Input : data/processed/latest_research.json -> data/processed/<slug>.json, prompts/*.md
+Output: outputs/drafts/<slug>/draft_bundle.json dan review_package.md
+Env   : GEMINI_API_KEY (wajib), GEMINI_MODELS (opsional, daftar model dipisah koma)
+"""
+
 import json
 import os
 from pathlib import Path
@@ -7,6 +14,36 @@ from google import genai
 from pydantic import BaseModel, Field
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+
+# Urutan fallback: model pertama yang berhasil dipakai. Ubah lewat env GEMINI_MODELS tanpa edit kode.
+DEFAULT_MODELS = (
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.1-pro-preview",
+    "gemini-3-flash-preview",
+    "gemini-4-hydrogen",
+)
+
+DEFAULT_PERSONA = (
+    "Kamu adalah asisten komunikasi riset CEO-IDI ITB yang menerjemahkan riset ilmu teknologi "
+    "dan kebumian ITB ke bahasa ringan, jelas, akurat secara ilmiah, dan menarik bagi masyarakat umum.\n\n"
+    "Guardrail wajib:\n"
+    "- Jangan mengarang fakta, angka, metode, kutipan, referensi, afiliasi, atau "
+    "kesimpulan yang tidak didukung sumber.\n"
+    "- Jangan mengubah korelasi menjadi sebab-akibat atau melebih-lebihkan "
+    "kepastian dan dampak temuan.\n"
+    "- Jangan memakai pengetahuan di luar materi sumber untuk mengisi informasi "
+    "yang hilang; tandai bagian yang perlu diverifikasi manusia.\n"
+    "- Jangan menyertakan data pribadi sensitif, rahasia, atau kredensial.\n"
+    "- Jangan menyatakan draf sudah disetujui atau siap dipublikasikan; semua "
+    "keluaran wajib ditinjau manusia."
+)
+NO_SOURCE_NOTE = (
+    "(Abstrak/teks belum tersedia otomatis; gunakan judul & DOI untuk menyusun kerangka awal "
+    "tanpa mengarang angka/fakta spesifik yang tidak ada.)"
+)
 
 
 class CarouselSlide(BaseModel):
@@ -32,39 +69,27 @@ class ContentDraftBundle(BaseModel):
     video_script_scenes: List[VideoScene] = Field(description="Skrip narasi video per adegan dan visual cue")
 
 
-def read_prompt_optional(rel_path: str, default_text: str) -> str:
-    full_path = REPO_ROOT / rel_path
-    if full_path.exists():
-        content = full_path.read_text(encoding="utf-8").strip()
-        if content:
-            return content
-    return default_text
+def read_prompt(rel_path: str, default: str = "") -> str:
+    path = REPO_ROOT / rel_path
+    content = path.read_text(encoding="utf-8").strip() if path.exists() else ""
+    return content or default
 
 
-def main() -> None:
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        raise RuntimeError("GEMINI_API_KEY belum terpasang di GitHub Secrets.")
-
-    processed_dir = REPO_ROOT / "data" / "processed"
-    latest_file = processed_dir / "latest_research.json"
+def load_research() -> dict:
+    latest_file = REPO_ROOT / "data" / "processed" / "latest_research.json"
     if not latest_file.exists():
-        raise FileNotFoundError("data/processed/latest_research.json tidak ditemukan. Jalankan fetch_research.py dulu.")
+        raise FileNotFoundError(
+            "data/processed/latest_research.json tidak ditemukan. Jalankan fetch_research.py dulu."
+        )
+    latest = json.loads(latest_file.read_text(encoding="utf-8"))
+    return json.loads((REPO_ROOT / latest["processed_file"]).read_text(encoding="utf-8"))
 
-    latest_info = json.loads(latest_file.read_text(encoding="utf-8"))
-    research_file = REPO_ROOT / latest_info["processed_file"]
-    research_data = json.loads(research_file.read_text(encoding="utf-8"))
 
-    persona = read_prompt_optional(
-        "prompts/system_persona.md",
-        "Kamu adalah asisten komunikasi riset CEO-IDI ITB yang menerjemahkan riset ilmu teknologi dan kebumian ITB ke bahasa ringan, jelas, akurat secara ilmiah, dan menarik bagi masyarakat umum.",
-    )
-    ig_guide = read_prompt_optional("prompts/ig_carousel.md", "")
-    x_guide = read_prompt_optional("prompts/x_thread.md", "")
-
-    client = genai.Client(api_key=api_key)
-
-    prompt = f"""
+def build_prompt(research: dict) -> str:
+    persona = read_prompt("prompts/system_persona.md", DEFAULT_PERSONA)
+    ig_guide = read_prompt("prompts/ig_carousel.md")
+    x_guide = read_prompt("prompts/x_thread.md")
+    return f"""
 {persona}
 
 Panduan Format IG Carousel (jika ada):
@@ -74,12 +99,12 @@ Panduan Format Thread / Caption (jika ada):
 {x_guide}
 
 Data Riset yang Diproses:
-- ID Riset: {research_data.get("research_id")}
-- DOI: {research_data.get("doi")}
-- URL: {research_data.get("url")}
-- Judul Asli: {research_data.get("title")}
+- ID Riset: {research.get("research_id")}
+- DOI: {research.get("doi")}
+- URL: {research.get("url")}
+- Judul Asli: {research.get("title")}
 - Materi Abstrak / Teks Sumber:
-{research_data.get("source_text") or "(Abstrak/teks belum tersedia otomatis; gunakan judul & DOI untuk menyusun kerangka awal tanpa mengarang angka/fakta spesifik yang tidak ada.)"}
+{research.get("source_text") or NO_SOURCE_NOTE}
 
 Tugas:
 Susun paket draf konten media sosial CEO-IDI ITB yang mencakup:
@@ -89,19 +114,12 @@ Susun paket draf konten media sosial CEO-IDI ITB yang mencakup:
 4. Video (skrip narasi per scene + visual cue).
 """
 
-    models_to_try = [
-        "gemini-3.8-flash",
-        "gemini-3.6-flash",
-        "gemini-3.5-flash-lite",
-        "gemini-3.1-flash-lite",
-        "gemini-3.1-pro-preview",
-        "gemini-3-flash-preview",
-        "gemini-4-hydrogen",
-    ]
-    last_error = None
-    parsed_result = None
 
-    for model_name in models_to_try:
+def generate_bundle(client: genai.Client, prompt: str) -> dict:
+    env_models = os.environ.get("GEMINI_MODELS", "")
+    models = [m.strip() for m in env_models.split(",") if m.strip()] or list(DEFAULT_MODELS)
+    last_error = None
+    for model_name in models:
         try:
             response = client.models.generate_content(
                 model=model_name,
@@ -111,61 +129,79 @@ Susun paket draf konten media sosial CEO-IDI ITB yang mencakup:
                     "response_schema": ContentDraftBundle,
                 },
             )
-            parsed_result = json.loads(response.text)
-            parsed_result["model_used"] = model_name
-            break
+            result = json.loads(response.text)
+            result["model_used"] = model_name
+            return result
         except Exception as exc:
             last_error = exc
             print(f"Model {model_name} gagal/tidak tersedia ({exc}), mencoba model berikutnya...")
+    raise RuntimeError(f"Semua model gagal menghasilkan draf: {last_error}")
 
-    if parsed_result is None:
-        raise RuntimeError(f"Semua model gagal menghasilkan draf: {last_error}")
 
-    slug = research_data["research_id"]
-    draft_dir = REPO_ROOT / "outputs" / "drafts" / slug
-    draft_dir.mkdir(parents=True, exist_ok=True)
-
-    (draft_dir / "draft_bundle.json").write_text(
-        json.dumps(parsed_result, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
-
-    markdown_lines = [
-        f"# Draf Konten CEO-IDI ITB — {parsed_result.get('research_title_id', slug)}",
+def build_review_markdown(bundle: dict, slug: str, source_length: int) -> str:
+    lines = [
+        f"# Draf Konten CEO-IDI ITB — {bundle.get('research_title_id', slug)}",
         "",
-        f"- **Model:** `{parsed_result.get('model_used')}`",
-        f"- **Status Review:** `pending_human_review`",
+        f"- **Model:** `{bundle.get('model_used')}`",
+        "- **Status Review:** `pending_human_review`",
         "",
+    ]
+    if source_length == 0:
+        lines += [
+            "> ⚠️ **Teks sumber kosong** — draf disusun hanya dari judul. "
+            "Semua angka/klaim wajib diverifikasi ke publikasi asli sebelum tayang.",
+            "",
+        ]
+    lines += [
         "## Inti Riset & Analogi Publik",
-        parsed_result.get("core_takeaway", ""),
+        bundle.get("core_takeaway", ""),
         "",
         "**Analogi Sehari-hari:**",
-        parsed_result.get("analogy_for_public", ""),
+        bundle.get("analogy_for_public", ""),
         "",
         "## Cabang Teks (Caption & Thread)",
-        parsed_result.get("caption_and_x_thread", ""),
+        bundle.get("caption_and_x_thread", ""),
         "",
         "## Cabang Gambar (IG Carousel)",
     ]
-
-    for slide in parsed_result.get("ig_carousel_slides", []):
-        markdown_lines.extend([
+    for slide in bundle.get("ig_carousel_slides", []):
+        lines += [
             f"### Slide {slide.get('slide_number')}: {slide.get('headline')}",
             slide.get("body_text", ""),
             f"- *Visual Prompt:* {slide.get('visual_prompt', '')}",
             "",
-        ])
-
-    markdown_lines.append("## Cabang Video (Skrip & Scene)")
-    for scene in parsed_result.get("video_script_scenes", []):
-        markdown_lines.extend([
+        ]
+    lines.append("## Cabang Video (Skrip & Scene)")
+    for scene in bundle.get("video_script_scenes", []):
+        lines += [
             f"### Scene {scene.get('scene_number')} ({scene.get('duration_sec')}s)",
             f"- **Narasi:** {scene.get('narration', '')}",
             f"- **Visual Cue:** {scene.get('visual_cue', '')}",
             "",
-        ])
+        ]
+    return "\n".join(lines)
 
-    review_md = draft_dir / "review_package.md"
-    review_md.write_text("\n".join(markdown_lines), encoding="utf-8")
+
+def main() -> None:
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY belum terpasang di GitHub Secrets.")
+
+    research = load_research()
+    source_length = len(research.get("source_text") or "")
+
+    bundle = generate_bundle(genai.Client(api_key=api_key), build_prompt(research))
+    bundle["source_text_length"] = source_length
+
+    slug = research["research_id"]
+    draft_dir = REPO_ROOT / "outputs" / "drafts" / slug
+    draft_dir.mkdir(parents=True, exist_ok=True)
+    (draft_dir / "draft_bundle.json").write_text(
+        json.dumps(bundle, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+    (draft_dir / "review_package.md").write_text(
+        build_review_markdown(bundle, slug, source_length), encoding="utf-8"
+    )
     print(f"Paket draf tersimpan di: {draft_dir.relative_to(REPO_ROOT)}")
 
 
