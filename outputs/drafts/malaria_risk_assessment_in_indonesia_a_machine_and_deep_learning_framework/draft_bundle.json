@@ -1,0 +1,84 @@
+{
+  "research_title_id": "Memetakan Risiko Malaria di Indonesia dengan Kecerdasan Buatan",
+  "core_takeaway": "Peneliti mengembangkan kerangka machine learning dan deep learning untuk memetakan risiko malaria di Indonesia berdasarkan kerentanan wilayah (susceptibility), kerentanan sosial-demografi (vulnerability), dan kapasitas layanan kesehatan (capacity). Ditemukan 38% wilayah tergolong sangat rentan secara lingkungan/fisik, 65% rentan secara demografi, dan 34% berkapasitas kesehatan rendah. Model mengidentifikasi 88 kota berisiko tinggi malaria, dengan prioritas intervensi pada 60 kota yang memiliki PDRB rendah, terutama di Kalimantan dan Papua.",
+  "analogy_for_public": "Mengukur risiko malaria seperti memeriksa kesiapan rumah menghadapi badai: bukan hanya melihat seberapa sering hujan lebat datang (kondisi lingkungan/susceptibility), tetapi juga melihat seberapa kokoh dinding rumah dan siapa penghuninya (kondisi sosial-usia/vulnerability), serta seberapa dekat letak posko medis darurat (kapasitas faskes/capacity). Ketiganya digabung untuk menentukan rumah mana yang paling mendesak butuh bantuan.",
+  "caption_and_x_thread": "Draf Caption IG:\nDi mana intervensi malaria paling mendesak dilakukan di Indonesia? Riset terbaru mengintegrasikan algoritma Machine Learning dan Deep Learning dengan data sosial-ekonomi untuk menilai risiko malaria secara komprehensif. Hasilnya: 88 kota teridentifikasi berisiko tinggi, dan 60 kota dengan PDRB rendah direkomendasikan menjadi prioritas intervensi, dengan konsentrasi risiko tertinggi di Kalimantan dan Papua. Kerangka berbasis data ini dirancang untuk membantu alokasi sumber daya kesehatan yang lebih tepat sasaran. Simak pembahasannya di carousel ini! [Catatan QA/QC: Perlu verifikasi manusia untuk daftar rinci 88 dan 60 kota sebelum publikasi kebijakan resmi].\n\nDraf X Thread:\n1/ Mengapa pendekatan penanganan malaria perlu berbasis data spasial dan sosial? Riset terbaru menyajikan kerangka Machine & Deep Learning untuk memetakan risiko malaria di seluruh Indonesia secara lebih terukur. Utas ringkas 🧵\n\n2/ Peneliti memadukan 3 komponen utama risiko: 1) Kerentanan lingkungan (susceptibility), 2) Kerentanan demografi (vulnerability seperti rasio usia & jenis kelamin), dan 3) Kapasitas fasilitas kesehatan (capacity).\n\n3/ Melalui algoritma Gradient Tree Boosting, CART, Random Forest, dan Deep Learning Multilayer Perceptron, model mengungkap 38% wilayah Indonesia sangat rentan secara lingkungan terhadap malaria, terutama di Kalteng, Kalbar, Kaltim, Sumsel, dan Papua.\n\n4/ Dari sisi kependudukan dan faskes, 65% wilayah tergolong memiliki kerentanan demografi tinggi, sementara 34% wilayah memiliki kapasitas akses kesehatan yang rendah. Kalimantan dan Papua konsisten menunjukkan faktor risiko tertinggi.\n\n5/ Hasil akhirnya: Ditemukan 88 kota/kabupaten dengan risiko malaria tinggi di Indonesia. Dari jumlah tersebut, 60 kota dengan Produk Domestik Regional Bruto (PDRB) rendah disarankan menjadi prioritas intervensi alokasi sumber daya.\n\n6/ Kerangka ini membantu pengambil kebijakan mengarahkan logistik, obat, dan tenaga medis secara presisi ke wilayah yang paling rentan dan minim fasilitas. Baca riset selengkapnya: https://www.sciencedirect.com/science/article/pii/S1569843225004406 [Catatan QA/QC: Draf materi edukasi sains, wajib melalui peninjauan internal tim sebelum rilis].",
+  "ig_carousel_slides": [
+    {
+      "slide_number": 1,
+      "headline": "AI dan Pemetaan Presisi Risiko Malaria di Indonesia",
+      "body_text": "Bagaimana kecerdasan buatan membantu memetakan 88 kota berisiko tinggi malaria hingga memprioritaskan wilayah intervensi?",
+      "visual_prompt": "Minimalist digital illustration of the Indonesian archipelago map overlaid with modern data points, machine learning node connections, and soft healthcare color accents (teal and warm coral)."
+    },
+    {
+      "slide_number": 2,
+      "headline": "Tantangan: Risiko Tak Hanya Soal Nyamuk",
+      "body_text": "Risiko malaria tidak semata-mata soal keberadaan vektor penyakit, melainkan kombinasi kondisi lingkungan, profil populasi, dan kemudahan menjangkau fasilitas kesehatan.",
+      "visual_prompt": "Clean infographic icon set showing three elements: environmental factors (forest/water), demographic profile (population/age), and healthcare building icon."
+    },
+    {
+      "slide_number": 3,
+      "headline": "Tiga Lensa Penilaian Berbasis AI",
+      "body_text": "Model menggabungkan Machine Learning & Deep Learning (Gradient Tree Boosting, CART, Random Forest, MLP) untuk menganalisis kerentanan lingkungan, sosial, dan kapasitas medis.",
+      "visual_prompt": "Diagram illustration showing data input layers feeding into a machine learning algorithm block, outputting a predictive risk heatmap."
+    },
+    {
+      "slide_number": 4,
+      "headline": "38% Wilayah Rentan Lingkungan",
+      "body_text": "Sebanyak 38% wilayah tergolong sangat rentan malaria secara fisik-lingkungan. Wilayah yang paling terdampak meliputi Kalimantan Tengah, Kalimantan Barat, Kalimantan Timur, Sumatera Selatan, dan Papua.",
+      "visual_prompt": "Vector map of Indonesia highlighting specific provinces: Central Kalimantan, West Kalimantan, East Kalimantan, South Sumatra, and Papua with risk indicator gradients."
+    },
+    {
+      "slide_number": 5,
+      "headline": "Kesenjangan Kapasitas & Kerentanan Sosial",
+      "body_text": "Riset mencatat 65% wilayah memiliki kerentanan demografis tinggi (faktor rasio usia & gender) dan 34% wilayah memiliki kapasitas akses kesehatan yang masih rendah.",
+      "visual_prompt": "Two comparative circular data visualizations: one showing 65 percent high vulnerability, another showing 34 percent low healthcare capacity."
+    },
+    {
+      "slide_number": 6,
+      "headline": "88 Kota Berisiko, 60 Jadi Prioritas",
+      "body_text": "Model final menetapkan 88 kota berisiko tinggi. Sebanyak 60 kota dengan PDRB rendah diprioritaskan agar bantuan sumber daya kesehatan tepat sasaran bagi yang paling membutuhkan.",
+      "visual_prompt": "Graphic showcasing a prioritized target list concept: 88 high risk cities funneled into 60 low-PDRB priority intervention targets."
+    },
+    {
+      "slide_number": 7,
+      "headline": "Sains Data untuk Kebijakan Berkelanjutan",
+      "body_text": "Pendekatan berbasis data mendukung penentuan prioritas logistik dan intervensi malaria yang lebih terarah. Bagaimana pandangan Anda mengenai pemanfaatan AI dalam kesehatan publik?",
+      "visual_prompt": "Modern layout featuring ITB/IDEO communication visual branding, call-to-action button icon, and clear discussion prompt."
+    }
+  ],
+  "video_script_scenes": [
+    {
+      "scene_number": 1,
+      "duration_sec": 5,
+      "narration": "Menentukan daerah prioritas malaria di Indonesia bukan perkara mudah.",
+      "visual_cue": "Opening aerial shot transition of Indonesian landscape with digital data grid overlay."
+    },
+    {
+      "scene_number": 2,
+      "duration_sec": 10,
+      "narration": "Sebuah riset terbaru memadukan algoritma Machine Learning dan Deep Learning dengan data sosial-ekonomi untuk memetakan risiko secara presisi.",
+      "visual_cue": "Animated motion graphic showing machine learning network nodes analyzing multi-layered data maps."
+    },
+    {
+      "scene_number": 3,
+      "duration_sec": 15,
+      "narration": "Hasilnya, 38 persen wilayah tergolong sangat rentan secara lingkungan, terutama di Kalimantan Tengah, Kalimantan Barat, Kalimantan Timur, Sumatera Selatan, dan Papua.",
+      "visual_cue": "Map graphic highlighting the five mentioned provinces with clean percentage badges."
+    },
+    {
+      "scene_number": 4,
+      "duration_sec": 15,
+      "narration": "Riset ini juga memasukkan faktor demografi dan akses faskes, mengungkap 65 persen wilayah rentan secara sosial dan 34 persen minim kapasitas layanan medis.",
+      "visual_cue": "Infographic split screen showing demographic vulnerability icons alongside healthcare access gauges."
+    },
+    {
+      "scene_number": 5,
+      "duration_sec": 15,
+      "narration": "Dari 88 kota berisiko tinggi, model menetapkan 60 kota dengan PDRB rendah sebagai prioritas utama intervensi demi alokasi sumber daya kesehatan yang lebih adil dan terarah.",
+      "visual_cue": "Dynamic stat counter locking on 88 high-risk cities and narrowing to 60 priority cities, closing on IDEO/ITB research banner."
+    }
+  ],
+  "model_used": "gemini-3.8-flash",
+  "source_text_length": 1506
+}
