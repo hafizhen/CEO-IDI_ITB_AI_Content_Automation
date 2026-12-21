@@ -1,4 +1,4 @@
-# CEO-IDI-ITB AI Automation
+# CEO-IDI ITB AI Content Automation
 Repositori ini disusun untuk mengotomatisasi alur pembuatan konten media sosial berbasis AI guna mendukung komunikasi publik **CEO-IDI ITB**. Fokus utamanya adalah menerjemahkan hasil riset terbaru di bidang ilmu teknologi dan kebumian, khususnya di ITB ke dalam cerita atau format konten (gambar atau video dan skrip teks) yang ringan, jelas, dan menarik untuk masyarakat luas.
 
 ## Ringkasan Proyek
