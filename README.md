@@ -24,7 +24,8 @@ Repositori ini disusun untuk mengotomatisasi alur pembuatan konten media sosial 
 - `outputs/drafts/` — Hasil draf konten media sosial sebelum diperiksa dan ditayangkan.
 
 ## Skenario Penggunaan dan Input
-Jalankan workflow **CEOIDI ITB AI Content Automation** dari tab **Actions** di GitHub melalui **Run workflow**. Isi minimal satu input berikut:
+**Penggunaan Saat Ini (Khusus Operator / Developer Repo)**
+Saat ini pipeline baru bisa dijalankan secara manual oleh pemilik atau kolaborator repo melalui **tab Actions → CEOIDI ITB AI Content Automation → Run workflow**. Integrasi antarmuka non-teknis (seperti input/QA via email) belum diimplementasikan. Isi minimal satu input berikut:
 
 | Input workflow | Isi | Perilaku |
 | --- | --- | --- |
