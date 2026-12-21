@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       doi:
-        description: 'DOI atau Judul Publikasi Riset (Opsional, contoh: 10.5194/isprs-archives-XLVIII-2-W8-2024-411-2024)'
+        description: 'DOI atau Judul Publikasi Riset (Opsional, contoh: Malaria risk assessment in Indonesia: a machine and deep learning framework)'
         required: false
         type: string
       url:
